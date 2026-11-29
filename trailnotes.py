@@ -55,7 +55,7 @@ def add_entry(text: str, path: Path) -> None:
 def show_entries(limit: int, path: Path) -> None:
     entries = read_entries(path)
     if not entries:
-        print("No notes yet. Add one with: trailnotes add \"A thought for today\"")
+        print('No notes yet. Add one with: python3 trailnotes.py add "A thought for today"')
         return
     for entry in entries[-limit:]:
         print(f"{entry['created_at']}  {entry['text']}")
